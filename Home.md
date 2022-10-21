@@ -4,7 +4,9 @@
 ## Авторизация
 Для авторизации вы должны вставить свой апи ключ в хедер "Authorization"
 ```json
-{"Authorization": "Bearer 4f7d30e3-3773-4d3b-b06f-653ec48e469c"}
+{    
+    "Authorization": "Bearer 4f7d30e3-3773-4d3b-b06f-653ec48e469c"
+}
 ```
 ## Запуск автовывода (1)
 Для запуска автовывода вы должны сделать post запрос на `/openapi/withdraw/start`  
