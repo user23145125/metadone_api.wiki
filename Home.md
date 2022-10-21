@@ -56,7 +56,7 @@ _3) Включить автовывод (1)_
 Request:
 ```json
 {
-    "wallets": ["address1 privateKey1", "address2 privateKey2"]
+    "wallets": ["address1 privateKey1", "privateKey2", "mnemonicPhrase"]
 }
 ```
 Response:
@@ -76,7 +76,7 @@ _3) Запустить автовывод (1)_
 Request: 
 ```json
 {
-    "wallets": ["address1 privateKey1", "address2 privateKey2"]
+    "wallets": ["address1 privateKey1", "privateKey2", "mnemonicPhrase"]
 }
 ```
 Response:
