@@ -43,17 +43,7 @@ Response:
     "active": true
 }
 ```
-## Получение кошельков с автовывода (4)
-Чтобы получить кошельки с автовывода, вы должны сделать post запрос на `/openapi/withdraw/getwallets` 
-  
-Request: no params  
-   
-Response:
-```json
-{
-    "wallets": ["address1 privateKey1", "address2 privateKey2"]
-}
-```
+
 ## Добавление кошельков в автовывод  (5)
 _Для того чтобы добавить кошельки вам нужно:_  
 _1) Выключить автовывод (2)_  
